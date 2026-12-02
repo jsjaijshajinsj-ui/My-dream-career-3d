@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#111827">
+    <title>My Dream Career 3D</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div id="game">
+
+    <header class="topbar">
+        <div>
+            <div class="brand">MY DREAM CAREER</div>
+            <div class="subtitle">3D PROFESSIONAL SIMULATOR</div>
+        </div>
+
+        <div class="stats">
+            <span id="money">€ 2.500</span>
+            <span id="level">LIVELLO 1</span>
+        </div>
+    </header>
+
+    <div id="scene-container"></div>
+
+    <section class="mission">
+        <div class="mission-title">IL TUO UFFICIO</div>
+        <div id="message">Benvenuta! Esplora il tuo nuovo ufficio.</div>
+    </section>
+
+    <div class="controls">
+        <div class="joystick-area">
+            <div id="joystick">
+                <div id="stick"></div>
+            </div>
+            <small>MOVIMENTO</small>
+        </div>
+
+        <div class="look-hint">
+            TRASCINA PER GUARDARE
+        </div>
+
+        <div class="action-buttons">
+            <button id="interact">INTERAGISCI</button>
+            <button id="build">COSTRUISCI</button>
+        </div>
+    </div>
+
+    <nav class="bottom-menu">
+        <button id="homeButton">⌂<span>Ufficio</span></button>
+        <button id="careerButton">♙<span>Carriera</span></button>
+        <button id="projectButton">▧<span>Progetti</span></button>
+        <button id="shopButton">▣<span>Negozio</span></button>
+    </nav>
+
+    <div id="build-panel" class="panel hidden">
+        <div class="panel-heading">
+            <strong>EDITOR 3D</strong>
+            <button id="closeBuild">✕</button>
+        </div>
+
+        <p>Scegli cosa inserire nel tuo ambiente</p>
+
+        <div class="build-grid">
+            <button data-item="wall">▰<span>Parete</span></button>
+            <button data-item="desk">▤<span>Scrivania</span></button>
+            <button data-item="sofa">▰<span>Divano</span></button>
+            <button data-item="plant">♧<span>Pianta</span></button>
+        </div>
+
+        <button id="placeButton" class="primary">
+            INSERISCI OGGETTO
+        </button>
+        <button id="rotateButton" class="secondary">
+            RUOTA OGGETTO
+        </button>
+    </div>
+
+    <div id="career-panel" class="panel hidden">
+        <div class="panel-heading">
+            <strong>LA TUA CARRIERA</strong>
+            <button class="closePanel">✕</button>
+        </div>
+        <p>Scegli la tua professione.</p>
+        <div class="career-grid">
+            <button data-career="Architetto">🏗️ Architetto</button>
+            <button data-career="Interior Designer">🏠 Interior Designer</button>
+            <button data-career="Ingegnere edile">📐 Ingegnere edile</button>
+            <button data-career="Fashion Designer">👗 Fashion Designer</button>
+            <button data-career="Chef">👩‍🍳 Chef</button>
+        </div>
+        <p id="career-message"></p>
+    </div>
+
+    <div id="project-panel" class="panel hidden">
+        <div class="panel-heading">
+            <strong>I TUOI PROGETTI</strong>
+            <button class="closePanel">✕</button>
+        </div>
+        <p id="project-info">Nessun progetto completato.</p>
+        <button id="clientButton" class="primary">
+            NUOVO INCARICO
+        </button>
+        <button id="finishButton" class="secondary">
+            CONSEGNA PROGETTO
+        </button>
+    </div>
+
+    <div id="shop-panel" class="panel hidden">
+        <div class="panel-heading">
+            <strong>NEGOZIO MATERIALI</strong>
+            <button class="closePanel">✕</button>
+        </div>
+        <p>Acquista materiali e arredi per i tuoi progetti.</p>
+        <p>Disponibile nella prossima versione.</p>
+    </div>
+
+</div>
+
+<script type="module" src="/static/game.js"></script>
+</body>
+</html>
